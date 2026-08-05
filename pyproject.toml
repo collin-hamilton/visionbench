@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visionbench"
+version = "0.1.0"
+description = "repeatable machine-vision setup comparison from labeled images"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Collin Hamilton" }]
+
+[project.optional-dependencies]
+images = ["Pillow>=10,<13"]
+
+[project.scripts]
+visionbench = "visionbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

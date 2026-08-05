@@ -1,0 +1,17 @@
+{
+  "candidates": [
+    {
+      "name": "balanced ring light",
+      "image": "balanced.pgm",
+      "expected_text": "LOT 123",
+      "predicted_text": "LOT 123"
+    },
+    {
+      "name": "flat overhead light",
+      "image": "flat.pgm",
+      "expected_text": "LOT 123",
+      "predicted_text": "LOT 128"
+    }
+  ]
+}
+
