@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=83"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -12,7 +12,7 @@ license = { text = "MIT" }
 authors = [{ name = "Collin Hamilton" }]
 
 [project.optional-dependencies]
-images = ["Pillow>=10,<13"]
+images = ["Pillow>=13,<14"]
 
 [project.scripts]
 visionbench = "visionbench.cli:main"

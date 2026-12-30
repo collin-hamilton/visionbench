@@ -55,7 +55,7 @@ def load_image(path: str | Path) -> GrayImage:
         from PIL import Image
     except ImportError as error:
         raise RuntimeError("install visionbench[images] to read PNG, JPEG or BMP files") from error
-    with Image.open(path) as source:
+    with Image.open(path, formats=("PNG", "JPEG", "BMP")) as source:
         image = source.convert("L")
-        return GrayImage(image.width, image.height, tuple(image.getdata()), 255)
+        return GrayImage(image.width, image.height, image.get_flattened_data(), 255)
 
